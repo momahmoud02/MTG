@@ -23,7 +23,7 @@
 
 I built this as a portfolio case study. I wanted to see what a decision maker learns when growth, profitability, operations and delivery sit in one place instead of in separate reports.
 
-The headline is easy: revenue grew 41.5%. The interesting part is that revenue still landed 0.8% under plan and six of ten projects are delayed or at risk. No single metric explains both, so I split the work into five pages, each answering one business question.
+The headline is easy: revenue grew 41.5%. The interesting part is that revenue still landed 0.8% under plan and six of ten projects are delayed or at risk. I split the work into five pages, each answering one business question.
 
 > **Data note:** the figures come from a **sample dataset** I prepared for this case study. They are not reported results of any real company.
 
@@ -63,7 +63,7 @@ A single growth number hides a lot. Strong revenue can sit next to missed plans,
 
 ## What I learned
 
-The growth is real and profitability moved the right way, but the risk sits in delivery, not demand. The numbers show how profitability changed. They don't isolate how much came from prices, volumes or sales mix, so I kept that out of the conclusions.
+In this sample dataset, revenue grew 41.5% and gross margin rose 0.6 pts, while revenue landed 0.8% under plan and six of ten projects are delayed or at risk. The figures describe what changed. They do not show what caused it, so I kept causes out of the conclusions.
 
 ## Pages
 
@@ -95,5 +95,5 @@ The growth is real and profitability moved the right way, but the risk sits in d
 
 - **٥ صفحات:** نظرة عامة، وحدات الأعمال، الإيراد والتوزيع، التشغيل والموظفين، الميزانية والمشاريع.
 - **أهم الأرقام:** الإيراد 39.6 مليار جنيه (+41.5%)، مجمل الربح +45.3% يعني زاد أسرع من الإيراد، هامش مجمل الربح 21.4%، وEBITDA +60.4%.
-- **الملاحظة الأهم:** الإيراد جه أقل من الخطة بـ0.8% و6 مشاريع من 10 متأخرة أو في خطر، يعني الخطر في التنفيذ مش في الطلب.
-- **اللي اتعلمته:** الأرقام مش بتفصل دور السعر عن الكمية عن التنوع، فمحطتش استنتاج في ده.
+- **الملاحظة الأهم:** الإيراد جه أقل من الخطة بـ0.8% و6 مشاريع من 10 متأخرة أو في خطر، 
+- **اللي اتعلمته:** الأرقام بتوصف اللي اتغير في الداتا التجريبية، مش بتثبت سببه، فمحطتش استنتاجات عن الأسباب.
